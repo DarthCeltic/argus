@@ -4,7 +4,7 @@ ARGUS is a local instrument for working with Herculaneum scroll CT data. It walk
 CT volume to a surface to a detector output, and at each step it records where the result came from
 and why a step could not run. It works offline and has no cloud component.
 
-Built by **DarthCeltic** and **clexious** as part of Cinder Covenant. The maintained public
+Built by **DarthCeltic** and **clexious**. The maintained public
 distribution is [DarthCeltic/argus](https://github.com/DarthCeltic/argus); author, contributor and
 upstream credits remain in place.
 Current and preserved historical repository URLs are listed in
