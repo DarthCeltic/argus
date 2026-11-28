@@ -4,7 +4,7 @@
   "layout": "standalone",
   "tree_sha256_recipe": "sha256 of the UTF-8 text made of one line per row of `files`, rows ordered by path string: <path> NUL <sha256> newline. tools/verify_manifest.py recomputes it.",
   "file_count": 763,
-  "tree_sha256": "8e3aee0d97c8c01281a25dac717a746dd54b8c49a9d4962962888202b30985ab",
+  "tree_sha256": "3ac2d5fe734e2afd5864ef1c0318f4e5ee12c9afb434e5c86d78f8d0e8adbd35",
   "files": [
     {
       "path": ".dockerignore",
@@ -69,7 +69,7 @@
     {
       "path": "README.md",
       "bytes": 8487,
-      "sha256": "36be4671ac350413d83882342eab26cafd96cb16e91ec25923e67b9ed39f6fff"
+      "sha256": "57ccea6ed93b992f1166d58c37113e004884cc348d9fc042196517c452c54c6f"
     },
     {
       "path": "SBOM.cyclonedx.json",
@@ -3139,7 +3139,7 @@
     {
       "path": "docs/september_2026/README.md",
       "bytes": 7715,
-      "sha256": "e8b69e41f807b37e4905d3df30b573981ed1b10414fa96a63feae1090b4680df"
+      "sha256": "0a1579464729a98488c843ea6872a4709b5018e54286350ddfc9b67ef9ed3528"
     },
     {
       "path": "docs/september_2026/RESEARCH_COLLECTION_20260930.md",
