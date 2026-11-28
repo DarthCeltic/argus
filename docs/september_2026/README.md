@@ -1,6 +1,8 @@
 # September 2026: ARGUS and measured pipeline improvements
 
-Team Cinder Covenant — Ryan Gurganious and Daine Ball.
+This documents September 2026 work completed under the former Cinder Covenant
+affiliation. The current ARGUS repository is maintained by DarthCeltic; the
+historical team credit is preserved here for provenance.
 
 ## Review the contributions
 
