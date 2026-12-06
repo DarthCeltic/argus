@@ -1,6 +1,6 @@
 {
   "schema": "argus-september-delivery-manifest-v1",
-  "created_utc": "2026-09-30T20:30:24.615593+00:00",
+  "created_utc": "2026-12-06T00:04:37+00:00",
   "files": [
     {
       "path": "CONTRIBUTION_SELECTION.md",
@@ -68,16 +68,6 @@
       "sha256": "492eb4025d54e2357ecdc4e97e1ef39999844d1c60806a31eddc4df87604f8d3"
     },
     {
-      "path": "FORM_RESPONSE_PUBLIC_NOW.txt",
-      "bytes": 3785,
-      "sha256": "47861b339ba718829e3ca14ea4b3634d3cddb3a7de4d9d2c7fecf93971be2aaf"
-    },
-    {
-      "path": "FORM_RESPONSE_WITH_PACKAGE.txt",
-      "bytes": 4407,
-      "sha256": "bd52eb2455b1fed3cf172e396a83f6015c05512b1f41b0314586b79ee835bc8b"
-    },
-    {
       "path": "images/runtime_after.png",
       "bytes": 99626,
       "sha256": "8a387b9522717efe1d98a93b722252b51c9b73c56085c0cb957b453eb0da139e"
@@ -109,8 +99,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4600,
-      "sha256": "6f9a247cc47831446eb9905e58e72da541a6f8377d889959b5b1a5dc1d409d9a"
+      "bytes": 4391,
+      "sha256": "f6e894dd24ff09dffb3ab1f01d8d6e45d684d1ce06f86b6abdff0832ee5ff62e"
     },
     {
       "path": "REPRODUCE.md",
@@ -136,11 +126,6 @@
       "path": "review/VILLA_1901_BODY.md",
       "bytes": 3615,
       "sha256": "958d7e6427363832bcb7534d67473b3ce3e4bc62d5560f4dad07f5222b347894"
-    },
-    {
-      "path": "TEAM_FIELD.txt",
-      "bytes": 151,
-      "sha256": "4700c26c1212f409c14344ad7ad3760fa44ca59518ce5b2311f6223ff98cf53e"
     },
     {
       "path": "verify_package.py",

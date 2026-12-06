@@ -1,8 +1,7 @@
 # September 2026: ARGUS and measured pipeline improvements
 
-This documents September 2026 work completed under the former Cinder Covenant
-affiliation. The current ARGUS repository is maintained by DarthCeltic; the
-historical team credit is preserved here for provenance.
+This documents the September 2026 ARGUS release. The current repository is
+maintained by DarthCeltic.
 
 ## Review the contributions
 
@@ -10,7 +9,7 @@ historical team credit is preserved here for provenance.
 - **Find every released research resource:** [public resource index](PUBLIC_RESOURCES.md), with per-scroll original CT links, downloadable trained checkpoints, computed geometry/atlas files and reproduction status. [Four own trained baselines](https://huggingface.co/darthceltic85/argus-research-baselines) and the [research resource dataset](https://huggingface.co/datasets/darthceltic85/argus-research-resources) are public; the CT pixels remain on their already-public original host.
 - **Reusable PHerc0268 starter:** [coordinate index and source-access kit](../../artifacts/pherc0268_starter/README.md), with 342 retained-field records, a deterministic 24-field sampler, a local loader and an opt-in reconstruction recipe. No CT arrays or weights are bundled; verification used metadata, stored-byte hashes and synthetic arrays.
 
-- **ARGUS:** [evidence package](evidence/README.md), [downloadable ZIP](ARGUS_SEPTEMBER_2026_EVIDENCE.zip), [public control instructions](../PUBLIC_RUN.md). The current source includes the runtime-isolation correction and its three fixtures in the portable CI runner.
+- **ARGUS:** [evidence package](evidence/README.md), [public control instructions](../PUBLIC_RUN.md). The current source includes the runtime-isolation correction and its three fixtures in the portable CI runner.
 - **Villa input checks:** [PR #1897](https://github.com/ScrollPrize/villa/pull/1897), [recorded real-data failure](evidence/evidence/INFERENCE_FAILURE.json).
 - **Villa renderer:** [PR #1901](https://github.com/ScrollPrize/villa/pull/1901), [tested metadata correction and unchanged pixels](evidence/evidence/RENDERER_CORRECTION.json). The artifact names the tested candidate; consult the PR for its current publication/review status.
 - **Hecate:** [upstream PR #1](https://huggingface.co/scrollprize/hecate/discussions/1), [proposal and reproduction](hecate/PUBLIC_REVIEW_DRAFT.md), [numeric measurement](hecate/PUBLIC_MEASURED_RESULT_20260930.json), [source/test package](hecate/HECATE_SEPTEMBER_2026_CONTRIBUTION.zip). The PR is open for review; publication is not upstream acceptance.
@@ -33,7 +32,7 @@ Hecate's shared-feature candidate matches all **65,536 2D pixels and 1,048,576 3
 
 ## Evidence status and attribution
 
-The original September source/evidence release was published at commit `18cbbd3e079cf6cfb6278c8c9afdc7a5b773d37a`, with [all four portable CI jobs passing](https://github.com/Cinder-Covenant/ARGUS/actions/runs/36774438341). Later supplements are identified by their own Git revision and checks. Villa #1897 and #1901 remain open submissions; merged status applies to #1896 and #1902. Hecate PR #1 remains open and contains `24a28567c71ef9dd954a3367779c5f8a3481ad78`. See the [publication receipt](PUBLICATION_STATUS_20260930.md), [combined contribution description](COMBINED_FORM_RESPONSE.txt), and [contribution URLs](CONTRIBUTION_URLS.txt). This documentation does not record a submitted prize form.
+The original September source/evidence release was published at commit `18cbbd3e079cf6cfb6278c8c9afdc7a5b773d37a`, with [all four portable CI jobs passing](https://github.com/Cinder-Covenant/ARGUS/actions/runs/36774438341). Later supplements are identified by their own Git revision and checks. Villa #1897 and #1901 remain open submissions; merged status applies to #1896 and #1902. Hecate PR #1 remains open and contains `24a28567c71ef9dd954a3367779c5f8a3481ad78`. See the [publication receipt](PUBLICATION_STATUS_20260930.md) and [current contribution URLs](CONTRIBUTION_URLS.txt). Original form responses and the evidence ZIP are removed from this repository. Date-stamped URL lists in `release_history/` remain unchanged historical snapshots and may refer to those removed records.
 
 The sealed evidence folder is an immutable **prepublication snapshot**, so its files truthfully say they were local when assembled. This index is the publication wrapper. Original receipts and historical release manifests are preserved; the sealed folder contains no CT arrays, label arrays, checkpoints or unread-target images. Separate Hugging Face releases now provide four original trained checkpoints (4,125,955,140 bytes) and 254 resource files (46,032,414 bytes). Their exact revisions, identity checks and access limits are in the [public resource index](PUBLIC_RESOURCES.md). The current release-manifest successor links the previous manifest, archived in `release_history/`.
 
