@@ -2,9 +2,9 @@
 
 Generated from `argus/core/licence_registry.py` in this release. Edit the registry, not this page.
 
-## Built by
+## Current maintainer
 
-DarthCeltic and clexious.
+DarthCeltic.
 
 ## Thanks
 

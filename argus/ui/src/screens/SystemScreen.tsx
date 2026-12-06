@@ -930,8 +930,8 @@ function About() {
         </p>
       </div>
       <dl className="about-facts">
-        <dt>Built by</dt>
-        <dd>DarthCeltic and clexious.</dd>
+        <dt>Maintained by</dt>
+        <dd>DarthCeltic.</dd>
         <dt>Licence</dt><dd>Apache-2.0 (see LICENSE and NOTICE in the repository)</dd>
         <dt>Upstream</dt>
         <dd>

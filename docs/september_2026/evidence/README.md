@@ -24,7 +24,7 @@ ARGUS connects existing Vesuvius tools into a reproducible control workflow and 
 2. Inspect the [scoring evidence](evidence/PHERC0139_CONTROL_SCORE.json) and [actual inference failure](evidence/INFERENCE_FAILURE.json).
 3. Inspect the [renderer correction](evidence/RENDERER_CORRECTION.json), [C++ results](evidence/renderer_cpp_tests.txt) and [CLI results](evidence/renderer_cli_tests.txt).
 4. Compare the runtime captures below. These inspect a retained run; they do not show new inference.
-5. Follow [reproduction instructions](REPRODUCE.md). [MANIFEST.json](MANIFEST.json) binds each packaged file. Original receipts remain preserved locally; exported measurements carry their source hashes.
+5. Follow [reproduction instructions](REPRODUCE.md). [MANIFEST.json](MANIFEST.json) binds each packaged file. Original measurement receipts remain preserved locally; exported measurements carry their source hashes.
 
 ### Runtime isolation — before
 
@@ -34,17 +34,13 @@ ARGUS connects existing Vesuvius tools into a reproducible control workflow and 
 
 ![Retained UI capture: two setup steps and acquisition next](images/runtime_after.png)
 
-## Form choices
+## Original submission records
 
-The two response files below are preserved as earlier drafts. Use the current canonical [combined contribution description](../COMBINED_FORM_RESPONSE.txt) and [contribution URL list](../CONTRIBUTION_URLS.txt) for the September form; this package does not submit it.
-
-- [Earlier public-now draft](FORM_RESPONSE_PUBLIC_NOW.txt).
-- [Earlier package-aware draft](FORM_RESPONSE_WITH_PACKAGE.txt).
-- [Team field](TEAM_FIELD.txt).
+The original form responses and team field are not included in this repository. For public project context, see the [September overview](../README.md) and [contribution URLs](../CONTRIBUTION_URLS.txt).
 
 ## Attribution and scope
 
-ARGUS by Ryan Gurganious and Daine Ball, Team Cinder Covenant. Vesuvius Challenge supplies the CT/labels; Villa and the released ink_9um authors supply the underlying preparation/inference. Credit Villa #1890 for its separate precision control, #1831 for physical units, #1905 for band prefetch and #1804 for reader-side handling of existing malformed stores. ARGUS source is Apache-2.0; Villa patches remain under Villa's MIT terms. Dataset terms are [Vesuvius Challenge open data](https://scrollprize.org/data), CC BY-NC 4.0. This package contains numeric reports and interface captures, no CT arrays, labels, weights or target images.
+ARGUS, maintained by Ryan Gurganious. Vesuvius Challenge supplies the CT/labels; Villa and the released ink_9um authors supply the underlying preparation/inference. Credit Villa #1890 for its separate precision control, #1831 for physical units, #1905 for band prefetch and #1804 for reader-side handling of existing malformed stores. ARGUS source is Apache-2.0; Villa patches remain under Villa's MIT terms. Dataset terms are [Vesuvius Challenge open data](https://scrollprize.org/data), CC BY-NC 4.0. This package contains numeric reports and interface captures, no CT arrays, labels, weights or target images.
 
 The previously generated 180-second walkthrough remains available locally, but contains third-party reference imagery and a LOCAL REVIEW ONLY title card. It is not included in this public distribution candidate; its original approval/attribution review remains outstanding. The two ARGUS interface captures above provide the retained before/after demonstration here.
 
