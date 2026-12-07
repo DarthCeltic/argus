@@ -9,6 +9,17 @@ Maintained by **DarthCeltic**. The public distribution is
 Current and preserved historical repository URLs are listed in
 [the URL map](docs/CURRENT_REPOSITORY_URLS.md).
 
+**What you can do with it**
+
+- Take a CT volume through the surface and detector stages, with a record at every step of where
+  each result came from, and of why a step could not run.
+- Run the synthetic verification tools offline on your own machine, and one public-data control
+  workflow (PHerc0139 w016) once you have the released checkpoint it uses. See
+  [Start ARGUS](#start-argus) below.
+- Start from published material: six-scroll CT selections, four trained representation
+  checkpoints, the PHerc1203 atlas and generated meshes, all listed in the
+  [public research resource index](docs/september_2026/PUBLIC_RESOURCES.md).
+
 > **Claim boundary.** This release ships no detector and makes no scientific claim.
 >
 > - It does not read unread scrolls, and it claims no ink, readability or prize result.
