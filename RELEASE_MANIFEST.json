@@ -4,7 +4,7 @@
   "layout": "standalone",
   "tree_sha256_recipe": "sha256 of the UTF-8 text made of one line per row of `files`, rows ordered by path string: <path> NUL <sha256> newline. tools/verify_manifest.py recomputes it.",
   "file_count": 755,
-  "tree_sha256": "993c05b7579b00adcf4869f6943e8818434a7d26f5edd81626060960b547a9e3",
+  "tree_sha256": "5d883e687432983e407e7d007f3875a8b59e062a8a97a014dd433ffa2c1b2420",
   "files": [
     {
       "path": ".dockerignore",
@@ -3538,8 +3538,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8413,
-      "sha256": "f2f63ab106a58fb8e23190077e56071cf8f0565e9ac1661f1e544c35842742b2"
+      "bytes": 9049,
+      "sha256": "c411ccd3f710566ad8c60c58866bf6b64a60b65594c7cff4df3d94cb7a7528c7"
     },
     {
       "path": "runtime/requirements-portable-ci.txt",
